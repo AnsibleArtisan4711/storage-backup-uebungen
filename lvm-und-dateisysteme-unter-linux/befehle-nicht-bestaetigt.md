@@ -13,3 +13,5 @@ Prüfliste für den ersten Durchlauf in den Hyper-V-VMs: Befund und Datum eintra
 | 06 | `quota_modell.py`; `beispiel_quota.txt` | nicht ausgeführt (Modell und Text) | auf `lv01` mit Quota-Option ausprobieren |
 | 07 | `e2fsck -n|-fy`, `debugfs`, `xfs_repair -n`, `dd` (künstliche Beschädigung) | L (Image-Dateien) | weitere Fehlerbilder im Labor erzeugen |
 | 08 | `mkfs.ext4 -N 200`, `df`, `df -i`, `du`, `find`; `schwelle.py`; `beispiel_mdadm_snapshot.txt` | L (Container); `schwelle.py`: erfundene Werte; `mdadm`, Snapshots: nicht ausgeführt | Überwachung mit echten `df`-Werten testen |
+
+**Nachtrag 14.12.2026:** Alle Skripte (`run_all.sh`) wurden im Cloud-Container erneut ausgeführt; die Ausgaben sind mit den Dateien in `beispiele/` identisch. Die neuen Befehle in den Abschnitten „Schritt für Schritt“ für `lv01` (Hyper-V-Platten, `lvcreate`, `lvextend`, `lvreduce`, Quotas, `mdadm`) wurden nicht ausgeführt; `New-VMSwitch`, `Add-VMHardDiskDrive` und `lvextend -r` sind nicht bestätigt.
