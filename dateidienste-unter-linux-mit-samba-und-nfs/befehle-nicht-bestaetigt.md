@@ -13,3 +13,7 @@ Prüfliste für den ersten Durchlauf in den Hyper-V-VMs: Befund und Datum eintra
 | 06 | `exports_pruefen.py`; `beispiel_nfs.txt` (`exportfs`, `showmount`, `mount -t nfs4`) | nicht ausgeführt (Modell und Text) | auf `fs01` und `lx01` ausführen |
 | 07 | `server min protocol`, `server signing`, `server smb encrypt`, `smbclient -m`, `--client-protection=encrypt` | L (Loopback) | mit `win11` prüfen |
 | 08 | `testparm`, `smbclient`, `tar --acls --xattrs`, `getfacl` | L (Loopback) | Wiederherstellung auf `fs01` üben |
+
+**Nachtrag 18.12.2026:** Alle acht Skripte der Reihe (`run_all.sh`) wurden im Cloud-Container (Ubuntu 24.04, Samba 4.19.5) erneut ausgeführt; die Ausgaben stimmten zeilengleich mit `beispiele/` überein. Zusätzlich wurden die korrigierten Zeilen für Modul 6 mit dem Modell `exports_pruefen.py` geprüft.
+
+Nicht ausgeführt: NFS (Server, Client, `exportfs`, `showmount`, `mount -t nfs4`), der Domänenbeitritt (`kinit`, `net ads join`, `wbinfo`), alle Windows-Teile (Datei-Explorer, `net use`), `mount -t cifs`, Hyper-V (`New-VMSwitch`, `Connect-VMNetworkAdapter`, Hyper-V-Manager), `systemctl`, Firewall-Befehle und `smbpasswd`/`useradd` auf `fs01` von Hand.
