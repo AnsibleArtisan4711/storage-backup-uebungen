@@ -19,3 +19,5 @@ Prüfliste für den ersten Durchlauf: Befund und Datum eintragen, danach den Hin
 | 11 | `massnahmen.py` | L | – |
 | 12 | `szenario_entscheid.py` (Übungsmodell), Vorgehen bei Angriff (Eindämmen, Beweise, Wiederherstellung) | L, Modell | mit IT-Forensik und Rechtsberatung abstimmen; Meldefristen prüfen |
 | 13 | `dr_gesamtcheck.py` | L | – |
+
+**Nachtrag 18.12.2026:** Alle Python-Skripte und `restore_zeit.sh` wurden im Cloud-Container (Ubuntu 24.04) mit den Parametern der Aufgaben erneut ausgeführt; die Ausgaben entsprachen `beispiele/`, die für Modul 4, 6 und 12 mehrere Läufe mit anderen Parametern enthalten. Im frischen Container musste `restic` nachinstalliert werden (davor brach Modul 7 ab). Nicht ausgeführt: Windows, `wbadmin`, Active Directory, Hyper-V-Labor, Internetphase, Planungs- und Schreibaufgaben. Die Normen (ISO 22301, BSI-Standard 200-4) wurden nicht gelesen.

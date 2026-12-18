@@ -28,6 +28,12 @@ Eine Linux-VM `srv-lin01` (Debian 12, Python 3, restic, bc), für Modul 8 option
 
 Summe 83,25 Stunden.
 
+## Weitere Dateien
+
+- [werkzeuge-einrichten.md](werkzeuge-einrichten.md): benötigte Werkzeuge für das Labor.
+- [befehle-nicht-bestaetigt.md](befehle-nicht-bestaetigt.md) und [lehrplan-korrekturen.md](lehrplan-korrekturen.md).
+- Seit dem 18.12.2026 hat jedes Modul „Hintergrund“ und „Schritt für Schritt“ mit der Kennzeichnung ausgeführt oder nicht ausgeführt je Aufgabe.
+
 ## Aufbau eines Moduls
 
 Ordner `NN-kurzname/` mit `README.md`, der Übung `NN.1-….md` (Lernziele, Voraussetzungen, Grundbegriffe, Aufgaben, Hinweise, Kontrollfragen, einklappbare Musterlösung, Erweiterungen, Quellen), den Skripten und Beispieldaten des Moduls und einem Ordner `beispiele/` mit den echten Ausgaben der Läufe. Die Module 2, 3, 4, 6, 10, 11 und 13 arbeiten mit CSV-Dateien (Semikolon als Trenner), die mit den Skripten zusammen im Modulordner liegen; Modul 13 enthält Kopien der Daten aus den Modulen 2, 4, 6 und 11.
