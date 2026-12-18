@@ -22,3 +22,5 @@ Prüfliste für den ersten Durchlauf in den Hyper-V-VMs: Befund und Datum eintra
 | 12 | `db_sicherung.py` (SQLite-Backup-API, Textdump), Journal-Modi | L (SQLite 3.45.1) | Fehlerfall der Dateikopie war nicht reproduzierbar; mit größerer Datenbank versuchen |
 | 12 | `pg_dump`, kontinuierliche Archivierung (PostgreSQL) | – | mit PostgreSQL-Server ausführen |
 | 13 | `bericht.py`, Grenzwerte (26 h, 90 Tage) | L | Grenzwerte mit betrieblichen Vorgaben abgleichen |
+
+**Nachtrag 18.12.2026:** Im Container erneut ausgeführt: Module 02, 03, 04, 05, 08 (`gfs.py`), 09 (gpg, openssl), 10, 12, 13; die Aufgaben mit Änderungen an Kopien der Skripte (02, 03, 04 Kettenbruch, 05 Trockenlauf und Abbruch, 13) wurden einzeln nachvollzogen. Nicht ausgeführt: alle `restic`-Befehle (Module 07, 08, 09 Teil 3, 11; Ausgaben vom 19.11.2026), Modul 06 (Windows, PowerShell, `wbadmin`, `vssadmin`, Menüwege des Server-Managers), PostgreSQL (Modul 12), die Meldung beim Entfernen des aktuell verwendeten restic-Schlüssels (Modul 09).
