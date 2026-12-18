@@ -16,3 +16,5 @@ Prüfliste für den ersten Durchlauf in den Hyper-V-VMs: Befund und Datum eintra
 | 09 | `kapazitaet.py` (erfundene Zahlen) | L (Python-Modell) | mit echten Messwerten rechnen |
 | 10 | `smartctl -i` auf Loop-Gerät; `smart_auswerten.py` (erfundene Ausgabe) | L (smartmontools 7.4); echtes SMART – | `smartctl -A` an echter Platte am Host prüfen |
 | 11 | `ausfall_planung.py` (Rebuild-Zeit, USV-Laufzeit) | L (Python-Modell, Annahmen) | mit Messwerten und echter USV prüfen |
+
+**Nachtrag 18.12.2026:** Alle Skripte wurden im Cloud-Container (Ubuntu 24.04) erneut ausgeführt; die Ausgaben entsprachen `beispiele/` bis auf UUIDs (Modul 1), die Kernelnummer in `smartctl` (Modul 10) und die Meldung zu `md_mod` in Modul 3: Im frischen Container fehlte `mdadm`; nach der Installation scheitert `mdadm --create` weiter, weil das Kernelmodul `md_mod` fehlt (Meldung „Module md_mod not found“ statt „modprobe: not found“). Nicht ausgeführt: echte RAID-Verbünde, NFS, Samba, `iscsiadm`, `multipath-tools`, echtes SMART an einer physischen Platte, das Hyper-V-Labor, Planungs- und Schreibaufgaben. Es wurde keine externe Quelle gelesen.
