@@ -15,3 +15,7 @@ Prüfliste für den ersten Durchlauf in den Hyper-V-VMs: Befund und Datum eintra
 | 08 | `btrfs filesystem usage`, `btrfs quota enable`, `btrfs qgroup limit/show`, `btrfs device add/remove`, `btrfs balance start -dconvert`; `quoten_zfs_modell.py` | L (Btrfs); ZFS: Modell | Auswirkung der Quoten auf die Leistung messen |
 | 09 | `cp --reflink`, Rollback durch `mv` und Snapshot, `mount -o degraded`, `btrfs replace start`, `btrfs balance -dconvert=raid1,soft`; `beispiel_zfs_wiederherstellung.txt` | L (simulierter Ausfall); ZFS: Text (nicht ausgeführt) | echten Plattentausch auf `fs01` üben |
 | 10 | `btrfs filesystem usage`, `btrfs subvolume list -s`; `diagnose.py` | L (Container) | Metadaten-Engpass im Labor nachstellen |
+
+**Nachtrag 18.12.2026:** Alle Skripte der Module 1 bis 10 (`run_all.sh`) wurden im Cloud-Container (Ubuntu 24.04, Kernel 6.18.44, `btrfs-progs` v6.6.3, `btrfs-compsize`, Python 3.13) erneut ausgeführt. Die Ausgaben stimmten mit `beispiele/` überein; abweichend waren nur Zufallswerte (Prüfsummen, UUIDs, Zeiten) und in Modul 2 die Zeile zu `modprobe`. Modul 7 brauchte zusätzlich das Paket `btrfs-compsize`; ohne es scheitert das Skript mit `compsize: command not found`.
+
+Nicht ausgeführt: ZFS (Modelle und Textdateien aus Fachwissen), Hyper-V-VM, `ssh`-Übertragung, Metadaten-Engpässe, Recherche- und Planungsaufgaben.
